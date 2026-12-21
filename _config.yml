@@ -1,0 +1,16 @@
+# GitHub Pages（Jekyll）：README.md 作为首页，docs/ 下的 .md 自动转成网页，站内 .md 链接自动改成网页链接。
+title: Claude Code / Codex 配置与报错手册
+description: Claude Code、Codex、CC Switch、Claude 桌面版配置第三方 API 的步骤，常见报错排查，每日更新各软件最新版本号。
+lang: zh-CN
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-relative-links
+  - jekyll-seo-tag
+  - jekyll-sitemap
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - scripts/
+  - data/
+  - LICENSE

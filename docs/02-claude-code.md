@@ -121,6 +121,6 @@ claude
 
 更多报错见 [常见报错速查](09-errors.md)。
 
-完整图文教程：[https://docs.xxapi.ai/claude-code](https://docs.xxapi.ai/claude-code)
+图文版新手教程：[https://docs.xxapi.ai/](https://docs.xxapi.ai/)（桌面版见 [Claude 桌面版接入 Claude](https://docs.xxapi.ai/quick-claude)）
 
 注册：[https://xxapi.ai/sign-up](https://xxapi.ai/sign-up)

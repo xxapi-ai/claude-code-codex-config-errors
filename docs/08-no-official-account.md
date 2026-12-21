@@ -8,7 +8,7 @@
 
 官方账号受官方的地区和付款条件约束，这些条件写在官方公开的政策里：
 
-- Anthropic 的 [Supported Regions Policy](https://www.anthropic.com/supported-countries) 写明，Claude.ai、Claude Code、API 等产品只在列出的国家和地区提供，未列出的地区都不支持。
+- Anthropic 的 [Supported Regions Policy](https://www.anthropic.com/legal/supported-regions) 写明，Claude.ai、Claude Code、API 等产品只在列出的国家和地区提供，未列出的地区都不支持。
 - OpenAI 的 API 也有 [支持的国家和地区列表](https://developers.openai.com/api/docs/supported-countries)。
 - 订阅和 API 充值通常需要官方接受的付款方式，例如官方支持地区发行的银行卡。
 
@@ -46,6 +46,6 @@ Codex 等 OpenAI 兼容接口：  https://xxapi.ai/v1
 2. 按 [注册与创建密钥](01-register-and-api-key.md) 创建密钥并充值。
 3. 按你用的工具选一篇教程配置。
 
-完整图文教程：[https://docs.xxapi.ai/getting-started](https://docs.xxapi.ai/getting-started)
+图文版新手教程：[https://docs.xxapi.ai/](https://docs.xxapi.ai/)
 
 注册：[https://xxapi.ai/sign-up](https://xxapi.ai/sign-up)

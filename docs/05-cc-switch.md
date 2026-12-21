@@ -101,6 +101,6 @@ shasum -a 256 ~/Downloads/CC-Switch-macos.dmg
 
 CC Switch 自身的使用问题和功能建议，请到它的 GitHub 仓库反馈。
 
-完整图文教程：[https://docs.xxapi.ai/cc-switch](https://docs.xxapi.ai/cc-switch)（下载页：[https://docs.xxapi.ai/cc-switch-download](https://docs.xxapi.ai/cc-switch-download)）
+图文版新手教程：[https://docs.xxapi.ai/](https://docs.xxapi.ai/)（CC Switch 最新版本号见 [各软件最新版本](versions.md)）
 
 注册：[https://xxapi.ai/sign-up](https://xxapi.ai/sign-up)

@@ -57,6 +57,6 @@
 
 已经配置过其他平台的，保留原提供商，另外添加 xxapi，确认能用后再决定是否停用旧的。
 
-完整图文教程：[https://docs.xxapi.ai/cherry](https://docs.xxapi.ai/cherry)
+图文版新手教程：[https://docs.xxapi.ai/](https://docs.xxapi.ai/)（生图见 [Cherry Studio 生图](https://docs.xxapi.ai/quick-cherry-image)）
 
 注册：[https://xxapi.ai/sign-up](https://xxapi.ai/sign-up)

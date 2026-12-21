@@ -73,6 +73,6 @@ Claude 桌面版（Claude Desktop）可以通过应用内置的第三方推理�
 
 **Cowork 和远程功能**：Cowork 对系统和虚拟化有额外要求，远程、云端或官方账号专属功能有独立条件，不会因为设置了 API 密钥就自动可用。先跑通基本对话。
 
-完整图文教程：[https://docs.xxapi.ai/claude-desktop](https://docs.xxapi.ai/claude-desktop)
+完整图文教程：[https://docs.xxapi.ai/quick-claude](https://docs.xxapi.ai/quick-claude)
 
 注册：[https://xxapi.ai/sign-up](https://xxapi.ai/sign-up)

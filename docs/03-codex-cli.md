@@ -122,6 +122,6 @@ codex
 
 想用桌面窗口，继续看 [Codex 桌面版配置](04-codex-desktop.md)。
 
-完整图文教程：[https://docs.xxapi.ai/codex](https://docs.xxapi.ai/codex)
+图文版新手教程：[https://docs.xxapi.ai/](https://docs.xxapi.ai/)（桌面版见 [Codex 桌面版接入 Codex](https://docs.xxapi.ai/quick-codex)）
 
 注册：[https://xxapi.ai/sign-up](https://xxapi.ai/sign-up)

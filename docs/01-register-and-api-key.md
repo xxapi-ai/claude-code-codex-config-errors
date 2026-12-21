@@ -62,6 +62,6 @@ API 密钥（API Key）是一串连接凭证，后面把它粘贴到工具的密
 - 图形界面切换：[CC Switch](05-cc-switch.md)
 - 聊天软件：[Cherry Studio](07-cherry-studio.md)
 
-完整图文教程：[https://docs.xxapi.ai/getting-started](https://docs.xxapi.ai/getting-started)
+图文版新手教程：[https://docs.xxapi.ai/](https://docs.xxapi.ai/)
 
 注册：[https://xxapi.ai/sign-up](https://xxapi.ai/sign-up)

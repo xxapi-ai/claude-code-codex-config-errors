@@ -1,6 +1,6 @@
 # GPT Image 2 API 调用示例：curl、Python 生成图片（xxapi）
 
-在 xxapi（[https://xxapi.ai](https://xxapi.ai)）上调用 GPT Image 2：用生图分组的 API 密钥（API Key），向 `https://xxapi.ai/v1/images/generations` 发 OpenAI 兼容的图片请求，`model` 填 `gpt-image-2` 就能出图。按张计价，不按 token，每张价格看 [模型广场](https://xxapi.ai/pricing) 的生图分组或 [价格表](https://docs.xxapi.ai/pricing)。
+在 xxapi（[https://xxapi.ai](https://xxapi.ai)）上调用 GPT Image 2：用生图分组的 API 密钥（API Key），向 `https://xxapi.ai/v1/images/generations` 发 OpenAI 兼容的图片请求，`model` 填 `gpt-image-2` 就能出图。按张计价，不按 token，每张价格看 [模型广场](https://xxapi.ai/pricing) 的生图分组。
 
 ## 1. 准备密钥
 
@@ -72,6 +72,6 @@ else:
 - **Failed to fetch 或总在相近时长中断**：先确认能打开 `https://xxapi.ai`，再检查本地代理和客户端的超时设置。带大图改图时，请求超过 64 MB 也会失败。
 - **返回 HTML 或 Unexpected token**：地址误填成了登录页、控制台地址或完整请求路径。
 
-完整图文教程：[https://docs.xxapi.ai/image-2](https://docs.xxapi.ai/image-2)
+图文版：[Cherry Studio 生图](https://docs.xxapi.ai/quick-cherry-image)
 
 注册：[https://xxapi.ai/sign-up](https://xxapi.ai/sign-up)

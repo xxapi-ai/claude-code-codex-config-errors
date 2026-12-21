@@ -72,6 +72,6 @@ launchctl setenv XXAPI_API_KEY "$XXAPI_API_KEY"
 
 **有回复，但 xxapi 没有记录**：核对日志的筛选范围和时间，确认是本地 Codex，新会话选中的模型和服务商正确。
 
-完整图文教程：[https://docs.xxapi.ai/codex-desktop](https://docs.xxapi.ai/codex-desktop)
+完整图文教程：[https://docs.xxapi.ai/quick-codex](https://docs.xxapi.ai/quick-codex)
 
 注册：[https://xxapi.ai/sign-up](https://xxapi.ai/sign-up)
