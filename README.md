@@ -47,12 +47,12 @@ Claude Code、Codex、Claude 桌面版、CC Switch、Cherry Studio 怎么配置�
 <!-- versions:start -->
 | 软件 | 最新正式版 | 发布日期（UTC） | 教程 |
 | --- | --- | --- | --- |
-| Claude Code | [2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353) | 2026-12-18 | [安装与配置](docs/02-claude-code.md) |
-| Codex CLI | [0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) | 2026-12-17 | [安装与配置](docs/03-codex-cli.md) |
-| CC Switch | [4.0.60](https://github.com/farion1231/cc-switch/releases/tag/v4.0.60) | 2026-12-21 | [下载与配置](docs/05-cc-switch.md) |
-| Cherry Studio | [2.2.9](https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.9) | 2026-12-20 | [下载与配置](docs/07-cherry-studio.md) |
+| Claude Code | [2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) | 2026-12-24 | [安装与配置](docs/02-claude-code.md) |
+| Codex CLI | [0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) | 2026-12-23 | [安装与配置](docs/03-codex-cli.md) |
+| CC Switch | [4.0.63](https://github.com/farion1231/cc-switch/releases/tag/v4.0.63) | 2026-12-26 | [下载与配置](docs/05-cc-switch.md) |
+| Cherry Studio | [2.2.12](https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.12) | 2026-12-25 | [下载与配置](docs/07-cherry-studio.md) |
 
-数据来自各软件官方 GitHub Releases 和 npm，每天自动检查，版本变化时更新（最近一次变化：2026-12-21）。更新说明摘要见 [docs/versions.md](docs/versions.md)。
+数据来自各软件官方 GitHub Releases 和 npm，每天自动检查，版本变化时更新（最近一次变化：2026-12-26）。更新说明摘要见 [docs/versions.md](docs/versions.md)。
 <!-- versions:end -->
 
 ## 链接
