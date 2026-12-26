@@ -2,7 +2,7 @@
 """每天查一次各软件的最新正式版，写进 data/versions.json、docs/versions.md 和 README 的版本表。
 
 数据只来自官方公开接口：GitHub Releases（/releases/latest，不含预发布版）和 npm registry 的 dist-tags。
-只有版本号变了才改文件（不为了“看起来新”改日期）。只用 Python 标准库，GitHub Actions 和本地都能直接跑：
+只有版本号变了才改文件（不为了“看起来新”改日期）。只用 Python 标准库，可以直接跑：
 
     python3 scripts/update_versions.py            # 有变化就写文件，打印变化
     python3 scripts/update_versions.py --check    # 只打印查到的版本，不写文件
@@ -101,7 +101,7 @@ def render_page(data):
     out = [
         "# Claude Code、Codex、CC Switch、Cherry Studio 最新版本号与更新说明",
         "",
-        "这一页由 GitHub Actions 每天自动检查一次，数据来自各软件官方 GitHub Releases 和 npm registry，版本变化时才更新。"
+        "这一页每天自动检查一次，数据来自各软件官方 GitHub Releases 和 npm registry，版本变化时才更新。"
         "更新说明摘要是官方原文的前几条，完整内容请点版本号看官方发布页。",
         "",
         f"最近一次版本变化：{data['changed']}（北京时间）",

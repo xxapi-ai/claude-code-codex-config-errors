@@ -1,6 +1,6 @@
 # Claude Code、Codex、CC Switch、Cherry Studio 最新版本号与更新说明
 
-这一页由 GitHub Actions 每天自动检查一次，数据来自各软件官方 GitHub Releases 和 npm registry，版本变化时才更新。更新说明摘要是官方原文的前几条，完整内容请点版本号看官方发布页。
+这一页每天自动检查一次，数据来自各软件官方 GitHub Releases 和 npm registry，版本变化时才更新。更新说明摘要是官方原文的前几条，完整内容请点版本号看官方发布页。
 
 最近一次版本变化：2026-12-21（北京时间）
 
