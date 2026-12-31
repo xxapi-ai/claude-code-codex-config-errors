@@ -2,7 +2,7 @@
 
 这一页每天自动检查一次，数据来自各软件官方 GitHub Releases 和 npm registry，版本变化时才更新。更新说明摘要是官方原文的前几条，完整内容请点版本号看官方发布页。
 
-最近一次版本变化：2026-12-29（北京时间）
+最近一次版本变化：2026-12-31（北京时间）
 
 ## Claude Code 2.1.358
 
@@ -30,15 +30,15 @@
 > - Codex can follow long-running MCP tasks to completion and display live progress in the TUI and `codex exec`. (#68372, #68972)
 > - Start a new session, resume a thread by name or ID, or open settings while a turn is running. (#68939)
 
-## CC Switch 4.0.65
+## CC Switch 4.0.66
 
-- 发布日期（UTC）：2026-12-29
-- 官方发布页：https://github.com/farion1231/cc-switch/releases/tag/v4.0.65
+- 发布日期（UTC）：2026-12-30
+- 官方发布页：https://github.com/farion1231/cc-switch/releases/tag/v4.0.66
 - 教程：[CC Switch 下载与配置](05-cc-switch.md)
 
 更新说明摘要（官方原文节选）：
 
-> - Grok Build Desktop（原来的 Cursor）现在可以和 Grok Build CLI 一起管理：切换登录账号、同步第三方 API Key、MCP 和插件，也能统计它的用量。
+> - Windows 上现在可以从会话管理里一键恢复会话；隐私过滤可以添加自己的关键词和正则规则；请求显示「未定价」时，点一下就能补上价格。界面新增巴西葡萄牙语。
 
 ## Cherry Studio 2.2.12
 
