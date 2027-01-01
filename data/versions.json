@@ -1,5 +1,5 @@
 {
-  "changed": "2026-12-31",
+  "changed": "2027-01-01",
   "software": {
     "claude-code": {
       "name": "Claude Code",
@@ -45,11 +45,11 @@
     },
     "cc-switch": {
       "name": "CC Switch",
-      "version": "4.0.66",
-      "published": "2026-12-30",
-      "release_url": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.66",
+      "version": "4.0.67",
+      "published": "2026-12-31",
+      "release_url": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.67",
       "summary": [
-        "Windows 上现在可以从会话管理里一键恢复会话；隐私过滤可以添加自己的关键词和正则规则；请求显示「未定价」时，点一下就能补上价格。界面新增巴西葡萄牙语。"
+        "年底了，CC Switch 可以为你生成一份年度报告，回顾这一年用 AI 编程的情况，还能存成海报分享。供应商也可以单独设置代理了，需要代理的走代理，其他的不受影响。"
       ],
       "guide": [
         "下载与配置",
